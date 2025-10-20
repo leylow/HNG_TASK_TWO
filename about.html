@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <title>About Me</title>
+</head>
+<body>
+    <nav class="page-nav">
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link" data-page="profile">Profile</a></li>
+            <li><a href="contact.html" class="nav-link" data-page="contact">Contact</a></li>
+            <li><a href="about.html" class="nav-link active" data-page="about">About Me</a></li>
+        </ul>
+    </nav>
+
+    <main data-testid="test-about-page" class="about-container">
+        <article class="about-card">
+            <header>
+                <h1>About Me</h1>
+            </header>
+
+            <div class="about-content">
+                <!-- Bio Section -->
+                <section class="about-section">
+                    <h2>Bio</h2>
+                    <p data-testid="test-about-bio">
+                        I'm Kalesanwo Olayinka, a passionate frontend developer with a keen interest in creating intuitive and beautiful user experiences. 
+                        With a background in web development and a love for clean code, I strive to build applications that not only look great but also 
+                        function seamlessly. When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or 
+                        enjoying a good game of football.
+                    </p>
+                </section>
+
+                <!-- Goals Section -->
+                <section class="about-section">
+                    <h2>Goals in This Program</h2>
+                    <ul data-testid="test-about-goals" class="goals-list">
+                        <li>
+                            <h3>Master Advanced Frontend Techniques</h3>
+                            <p>Deepen my knowledge of modern JavaScript frameworks and best practices to build more efficient and scalable applications.</p>
+                        </li>
+                        <li>
+                            <h3>Improve Accessibility Standards</h3>
+                            <p>Learn to create web applications that are fully accessible to all users, regardless of their abilities or devices.</p>
+                        </li>
+                        <li>
+                            <h3>Build a Strong Portfolio</h3>
+                            <p>Develop meaningful projects that showcase my skills and demonstrate my ability to solve real-world problems.</p>
+                        </li>
+                        <li>
+                            <h3>Contribute to Open Source</h3>
+                            <p>Actively participate in open-source communities and contribute code that helps other developers and improves the web ecosystem.</p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Confidence Section -->
+                <section class="about-section">
+                    <h2>Areas of Low Confidence</h2>
+                    <ul data-testid="test-about-confidence" class="confidence-list">
+                        <li>
+                            <h3>Backend Development</h3>
+                            <p>While I have basic knowledge of backend technologies, I'm still building confidence in designing scalable server architectures and database optimization.</p>
+                        </li>
+                        <li>
+                            <h3>DevOps and Deployment</h3>
+                            <p>I'm working on improving my understanding of CI/CD pipelines, containerization, and cloud deployment strategies.</p>
+                        </li>
+                        <li>
+                            <h3>Performance Optimization</h3>
+                            <p>I recognize the importance of web performance but want to deepen my expertise in profiling, optimization techniques, and best practices.</p>
+                        </li>
+                        <li>
+                            <h3>Team Leadership</h3>
+                            <p>As I grow in my career, I'm developing skills in mentoring junior developers and leading technical discussions within teams.</p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Future Note Section -->
+                <section class="about-section">
+                    <h2>Note to Future Self</h2>
+                    <p data-testid="test-about-future-note" class="future-note">
+                        Remember that growth comes from stepping outside your comfort zone. Every challenge you face is an opportunity to learn and improve. 
+                        Don't be afraid to ask for help, and always be willing to help others. The journey of becoming a great developer is not just about 
+                        technical skills—it's about building meaningful relationships, contributing to the community, and continuously evolving. Stay curious, 
+                        stay humble, and keep pushing forward. You've got this!
+                    </p>
+                </section>
+
+                <!-- Extra Thoughts Section -->
+                <section class="about-section">
+                    <h2>Extra Thoughts</h2>
+                    <div data-testid="test-about-extra" class="extra-thoughts">
+                        <p>
+                            The web development landscape is constantly evolving, and I believe that staying updated with the latest trends and technologies 
+                            is crucial. However, I also value the importance of mastering the fundamentals. A strong foundation in HTML, CSS, and JavaScript 
+                            will always be relevant, regardless of which frameworks or tools become popular.
+                        </p>
+                        <p>
+                            Collaboration is at the heart of great software development. I'm passionate about working with diverse teams, learning from 
+                            different perspectives, and building products that make a positive impact. I believe that good communication and empathy are 
+                            just as important as technical skills.
+                        </p>
+                        <p>
+                            Accessibility is not an afterthought—it's a fundamental aspect of web development. Every user deserves to have access to 
+                            information and services on the web, regardless of their abilities. I'm committed to building inclusive web experiences that 
+                            work for everyone.
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
